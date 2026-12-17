@@ -1,0 +1,56 @@
+{
+  "username": "krishhnathakurr0611-hub",
+  "name": "Krishna Thakur",
+  "accent": "#d7ff3c",
+  "roles": ["Software Engineer", "Full-Stack Developer", "AI & APIs"],
+  "chips": ["@krishhnathakurr0611-hub", "building in public"],
+  "headlines": [
+    "Building full-stack apps, AI tools, and clean APIs.",
+    "Featured: RakshAI, HerbCare-Final, Bajaj_APIRound.",
+    "Shipping code across JavaScript, Python, and Java."
+  ],
+  "about": "Software developer building practical AI, web, and API-driven applications across JavaScript, Python, and Java.",
+  "now": "building RakshAI and exploring AI & backend systems.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/krishhnathakur",
+      "url": "https://www.linkedin.com/in/krishhnathakur/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@krishhnathakurr0611-hub",
+      "url": "https://github.com/krishhnathakurr0611-hub"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "RakshAI__Final",
+      "description": "AI-powered safety and assistance application.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "HerbCare-Final",
+      "description": "Python-based herbal care and wellness application.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "RakshAI_SafeRoute",
+      "description": "Safe route navigation and safety-focused web app.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "Bajaj_APIRound",
+      "description": "Java backend API service built for the Bajaj API round.",
+      "language": "Java",
+      "language_color": "#b07219"
+    }
+  ],
+  "tools": ["js", "py", "java", "react", "nodejs", "git", "github"]
+}
