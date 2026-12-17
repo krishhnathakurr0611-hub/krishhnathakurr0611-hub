@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Krishna Thakur. Software Engineer / Full-Stack Developer / AI &amp; APIs.">
+  <img src="assets/hero.svg" width="100%" alt="Krishna Thakur. Salesforce Developer / Agentforce Specialist / Apex &amp; LWC.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Building full-stack apps, AI tools, and clean APIs. Featured: RakshAI, HerbCare-Final, Bajaj_APIRound. Shipping code across JavaScript, Python, and Java. Software developer building practical AI, web, and API-driven applications across JavaScript, Python, and Java. Right now: building RakshAI and exploring AI &amp; backend systems.">
+  <img src="assets/about.svg" width="100%" alt="Building scalable Salesforce CRM solutions with Apex, LWC &amp; Flows. Certified Platform Developer I &amp; Agentforce Specialist. 100+ Trailhead badges · TDX Bengaluru 2025 · AgentBlazer Innovator. Salesforce Developer Intern at Groviya Info Tech with hands-on experience in Apex, Triggers, Flows, SOQL/SOSL, LWC, Agentforce, and Salesforce security. Right now: building Agentforce AI workflows, LWC components, and TechNova Solutions CRM.">
 </p>
 
 <p align="center">
@@ -16,14 +16,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/krishhnathakurr0611-hub/RakshAI__Final"><img src="assets/project-1.svg" width="49%" alt="RakshAI__Final: AI-powered safety and assistance application."></a>
-  <a href="https://github.com/krishhnathakurr0611-hub/HerbCare-Final"><img src="assets/project-2.svg" width="49%" alt="HerbCare-Final: Python-based herbal care and wellness application."></a>
-  <a href="https://github.com/krishhnathakurr0611-hub/RakshAI_SafeRoute"><img src="assets/project-3.svg" width="49%" alt="RakshAI_SafeRoute: Safe route navigation and safety-focused web app."></a>
-  <a href="https://github.com/krishhnathakurr0611-hub/Bajaj_APIRound"><img src="assets/project-4.svg" width="49%" alt="Bajaj_APIRound: Java backend API service built for the Bajaj API round."></a>
+  <a href="https://github.com/krishhnathakurr0611-hub/Salesforce-Org"><img src="assets/project-1.svg" width="49%" alt="Salesforce-Org: Salesforce CRM &amp; TechNova project management with Apex, Triggers, Flows &amp; LWC."></a>
+  <a href="https://github.com/krishhnathakurr0611-hub/HerbCare-Final"><img src="assets/project-2.svg" width="49%" alt="HerbCare-Final: Herbal care application &amp; NSSAFE-presented research project."></a>
+  <a href="https://github.com/krishhnathakurr0611-hub/RakshAI__Final"><img src="assets/project-3.svg" width="49%" alt="RakshAI__Final: AI-powered safety and assistance application."></a>
+  <a href="https://github.com/krishhnathakurr0611-hub/Bajaj_APIRound"><img src="assets/project-4.svg" width="49%" alt="Bajaj_APIRound: Backend API service built for enterprise integration."></a>
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: js, py, java, react, nodejs, git, github">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: salesforce, js, java, py, html, css, git, github, vscode">
 </p>
 
 <p align="center">

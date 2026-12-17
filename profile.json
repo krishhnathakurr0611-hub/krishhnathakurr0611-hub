@@ -1,16 +1,16 @@
 {
   "username": "krishhnathakurr0611-hub",
   "name": "Krishna Thakur",
-  "accent": "#d7ff3c",
-  "roles": ["Software Engineer", "Full-Stack Developer", "AI & APIs"],
-  "chips": ["@krishhnathakurr0611-hub", "building in public"],
+  "accent": "#00A1E0",
+  "roles": ["Salesforce Developer", "Agentforce Specialist", "Apex & LWC"],
+  "chips": ["Platform Developer I", "100+ Trailhead Badges", "AgentBlazer Innovator"],
   "headlines": [
-    "Building full-stack apps, AI tools, and clean APIs.",
-    "Featured: RakshAI, HerbCare-Final, Bajaj_APIRound.",
-    "Shipping code across JavaScript, Python, and Java."
+    "Building scalable Salesforce CRM solutions with Apex, LWC & Flows.",
+    "Certified Platform Developer I & Agentforce Specialist.",
+    "100+ Trailhead badges · TDX Bengaluru 2025 · AgentBlazer Innovator."
   ],
-  "about": "Software developer building practical AI, web, and API-driven applications across JavaScript, Python, and Java.",
-  "now": "building RakshAI and exploring AI & backend systems.",
+  "about": "Salesforce Developer Intern at Groviya Info Tech with hands-on experience in Apex, Triggers, Flows, SOQL/SOSL, LWC, Agentforce, and Salesforce security.",
+  "now": "building Agentforce AI workflows, LWC components, and TechNova Solutions CRM.",
   "links": [
     {
       "kind": "linkedin",
@@ -25,8 +25,20 @@
       "url": "https://github.com/krishhnathakurr0611-hub"
     }
   ],
-  "work_subtitle": "things I built",
+  "work_subtitle": "Salesforce & engineering",
   "projects": [
+    {
+      "repo": "Salesforce-Org",
+      "description": "Salesforce CRM & TechNova project management with Apex, Triggers, Flows & LWC.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "HerbCare-Final",
+      "description": "Herbal care application & NSSAFE-presented research project.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
     {
       "repo": "RakshAI__Final",
       "description": "AI-powered safety and assistance application.",
@@ -34,23 +46,11 @@
       "language_color": "#f1e05a"
     },
     {
-      "repo": "HerbCare-Final",
-      "description": "Python-based herbal care and wellness application.",
-      "language": "Python",
-      "language_color": "#3572A5"
-    },
-    {
-      "repo": "RakshAI_SafeRoute",
-      "description": "Safe route navigation and safety-focused web app.",
-      "language": "JavaScript",
-      "language_color": "#f1e05a"
-    },
-    {
       "repo": "Bajaj_APIRound",
-      "description": "Java backend API service built for the Bajaj API round.",
+      "description": "Backend API service built for enterprise integration.",
       "language": "Java",
       "language_color": "#b07219"
     }
   ],
-  "tools": ["js", "py", "java", "react", "nodejs", "git", "github"]
+  "tools": ["salesforce", "js", "java", "py", "html", "css", "git", "github", "vscode"]
 }
